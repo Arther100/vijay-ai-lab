@@ -1,0 +1,11 @@
+Vijay AI Lab
+Copyright 2026 Vijay Arther
+
+This repository contains modified versions of projects from awesome-llm-apps
+(https://github.com/Shubhamsaboo/awesome-llm-apps), Copyright Shubham Saboo
+and contributors, licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Modifications by Vijay Arther: new per-project READMEs, Vijay AI Lab branding
+added to app entry files, dependency fixes, and an automated install +
+startup test suite (tests/). Each project's README.md lists the upstream path
+it is based on; the original README is kept as README.original.md.

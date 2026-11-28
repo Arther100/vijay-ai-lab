@@ -1,0 +1,7 @@
+streamlit
+agno>=2.2.10,<3
+openai
+icalendar
+google-search-results
+mcp>=1.9,<2
+ddgs

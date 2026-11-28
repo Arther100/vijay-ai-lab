@@ -1,0 +1,177 @@
+{
+  "01-hybrid-search-rag": {
+    "pass": false,
+    "status": "FAIL startup rc=2",
+    "note": "Installs fine. On first run it downloads a small reranker model from Hugging Face, which my test sandbox blocks, so startup wasn't confirmed here. Fixed by Vijay: unpinned pydantic 2.10.1, which broke with the current openai SDK."
+  },
+  "02-agentic-rag-reasoning": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai; updated knowledge.add_content() to the current agno knowledge.insert() API."
+  },
+  "03-corrective-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "04-local-rag-agent": {
+    "pass": false,
+    "status": "FAIL startup rc=1",
+    "note": "Installs fine. It needs Ollama and Qdrant running on your PC (it's a fully local app), which the test machine doesn't have. Fixed by Vijay: added missing openai, fastapi and uvicorn for agno AgentOS."
+  },
+  "05-vision-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: replaced google-generativeai with google-genai, which the code actually imports."
+  },
+  "06-rag-database-routing": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "07-knowledge-graph-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "08-chat-with-pdf": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "09-chat-with-youtube": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "10-chat-with-github": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added the gitpython and PyGithub extras the GitHub loader requires."
+  },
+  "11-chat-with-arxiv": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "12-travel-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "13-data-analysis-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: unpinned openai 1.58.1, which is too old for current agno."
+  },
+  "14-data-visualisation-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "15-blog-to-podcast": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "16-web-scraping-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "17-finance-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai, ddgs, fastapi and uvicorn."
+  },
+  "18-multimodal-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai."
+  },
+  "19-mixture-of-agents": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "20-meeting-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "21-investment-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing fastapi and uvicorn for agno AgentOS."
+  },
+  "22-customer-support-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "23-deep-research-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "24-personal-finance-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "25-multi-agent-researcher": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing ddgs, newspaper4k and lxml_html_clean."
+  },
+  "26-financial-coach": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing deprecated package for google-adk."
+  },
+  "27-email-outreach-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added sqlalchemy with asyncio support."
+  },
+  "28-product-launch-intel": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai; updated FirecrawlTools(search=, crawl=) to the current enable_search=/enable_crawl= API."
+  },
+  "29-voice-support-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "30-voice-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "31-github-mcp-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "32-travel-planner-mcp": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned agno below 3.0 (where MultiMCPTools was removed) and mcp below 2.0; swapped the removed GoogleSearchTools for WebSearchTools(backend=\"google\")."
+  },
+  "33-local-chatgpt-memory": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "34-hn-briefing-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  },
+  "35-chess-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+  }
+}
