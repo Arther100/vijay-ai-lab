@@ -1,0 +1,8 @@
+firecrawl-py>=4.0  # agno FirecrawlTools needs firecrawl.types (v2 SDK); app.extract() API matches
+duckduckgo-search==7.2.1
+agno>=2.2.10
+streamlit==1.41.1
+pandas
+requests
+exa_py
+ddgs

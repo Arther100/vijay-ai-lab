@@ -1,0 +1,11 @@
+streamlit 
+agno>=1.2,<2.0  # code uses the agno 1.x API (agno.document, agno.storage)
+openai
+psycopg-binary
+pgvector
+requests
+sqlalchemy
+pypdf
+duckduckgo-search
+nest_asyncio
+ddgs

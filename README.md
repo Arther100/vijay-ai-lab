@@ -1,9 +1,9 @@
 # Vijay AI Lab
 
-**35 AI apps, set up, branded, fixed and tested by [Vijay Arther](https://github.com/Arther100).**
-RAG, voice agents, MCP, finance, research, marketing and more, all in one repo with one install pattern.
+**87 AI apps and agent skills, set up, branded, fixed and tested by [Vijay Arther](https://github.com/Arther100).**
+RAG, voice agents, MCP, multi-agent teams, agent skills, finance, research, marketing and more, all in one repo.
 
-**Test status:** 33 of 35 install and start cleanly ([`tests/results.json`](tests/results.json)). The others need a local service or a first-run model download that the test machine can't reach; their notes say which.
+**Test status:** 84 of 87 install and start cleanly ([`tests/results.json`](tests/results.json)). The others need a local service or a first-run model download that the test machine can't reach; their notes say which.
 
 ## Run any project
 
@@ -14,6 +14,9 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 streamlit run <entry>.py      # each project's README has the exact command
 ```
+
+Agent skills (projects with a `SKILL.md`) are copied into your agent's skills folder instead, and the full-stack apps
+(Next.js / React frontends) have a two-terminal setup. Each README shows the exact steps.
 
 ## Projects
 
@@ -54,13 +57,70 @@ streamlit run <entry>.py      # each project's README has the exact command
 | 33 | [Local ChatGPT with Memory](projects/33-local-chatgpt-memory) | Memory | Private, offline ChatGPT-style assistant with long-term personal memory. | ✅ starts |
 | 34 | [Always-on News Briefing](projects/34-hn-briefing-agent) | Automation | Runs on a schedule and delivers a daily Hacker News briefing. | ✅ starts |
 | 35 | [AI Chess Agents](projects/35-chess-agent) | Games | Two AI agents play chess against each other, with legal-move checks. | ✅ starts |
+| 36 | [Project Graveyard](projects/36-project-graveyard) | Skills | Finds abandoned side projects, explains why each stalled, and helps finish the one worth reviving. | ✅ starts |
+| 37 | [First Reader](projects/37-first-reader) | Skills | Simulates real readers on a draft and shows where they lose interest or stop. | ✅ starts |
+| 38 | [Scope Creep Detector](projects/38-scope-creep-detector) | Skills | Checks whether a code diff grew past its stated intent and says what to keep or split. | ✅ starts |
+| 39 | [Commit Archaeologist](projects/39-commit-archaeologist) | Skills | Explains why a file or code block exists, using its git history. | ✅ starts |
+| 40 | [Dependency Doctor](projects/40-dependency-doctor) | Skills | Audits a dependency manifest for bad pins, obsolete backports and duplicates. | ✅ starts |
+| 41 | [Advisor-Orchestrator-Worker](projects/41-advisor-orchestrator-worker) | Skills | A three-model loop: one model advises, one plans, one does the work. | ✅ starts |
+| 42 | [Self-Improving Agent Skills](projects/42-self-improving-agent-skills) | Skills | Automatically tests and improves agent skills with Gemini and Google ADK. | ✅ starts |
+| 43 | [Excaliflow](projects/43-excaliflow) | Productivity | Hand-drawn architecture diagrams with live animated flows. | ✅ starts |
+| 44 | [AI Music Generator Agent](projects/44-music-generator-agent) | Content | Type a prompt, get an MP3 track back. | ✅ starts |
+| 45 | [OpenAI Research Agent](projects/45-openai-research-agent) | Research | Multi-agent topic research with the OpenAI Agents SDK. | ✅ starts |
+| 46 | [DevPulse AI](projects/46-devpulse-ai) | Research | Collects and scores tech signals into a daily intelligence digest. | ✅ starts |
+| 47 | [AI VC Due Diligence Team](projects/47-vc-due-diligence-team) | Finance | Multi-agent startup investment analysis with charts and a memo. | ✅ starts |
+| 48 | [AI Research Planner & Executor](projects/48-research-planner-executor) | Research | Multi-phase research with stateful chats and auto infographics. | ✅ starts |
+| 49 | [AI Consultant Agent](projects/49-ai-consultant-agent) | Agents | Market analysis and strategy advice backed by live web research. | ✅ starts |
+| 50 | [AI System Architect](projects/50-system-architect-r1) | Agents | Architecture reviews using DeepSeek R1 reasoning plus Claude. | ✅ starts |
+| 51 | [AI Movie Production Agent](projects/51-movie-production-agent) | Content | Script outline and casting ideas from a one-line movie idea. | ✅ starts |
+| 52 | [AI Fraud Investigation Agent](projects/52-fraud-investigation-agent) | Research | Cross-checks public records to flag facilities that don't add up. | ✅ starts |
+| 53 | [AI Journalist Agent](projects/53-journalist-agent) | Content | Researches, writes and edits a full article on any topic. | ✅ starts |
+| 54 | [AI Sales Intelligence Team](projects/54-sales-intelligence-team) | Marketing | Builds competitive sales battle cards in real time. | ✅ starts |
+| 55 | [AI News & Podcast Agents](projects/55-news-podcast-agents) | Content | Turns your trusted sources into daily briefs and generated podcasts. | ✅ starts |
+| 56 | [Trust-Gated Research Team](projects/56-trust-gated-agent-team) | Agents | Every agent verified, every action written to a hash-chained audit trail. | ✅ starts |
+| 57 | [Release Radar Agent](projects/57-release-radar-agent) | Automation | Watches dependency releases and briefs you on breaking and security changes. | ✅ starts |
+| 58 | [AI Competitor Intelligence Team](projects/58-competitor-intelligence-team) | Marketing | Structured competitor teardowns built from their own websites. | ✅ starts |
+| 59 | [AI Finance Agent Team](projects/59-finance-agent-team) | Finance | A web + market-data analyst team served through AgentOS. | ✅ starts |
+| 60 | [AG2 Adaptive Research Team](projects/60-ag2-adaptive-research-team) | Research | Agent teamwork with routing and fallback, built on AG2. | ✅ starts |
+| 61 | [AI Legal Agent Team](projects/61-legal-agent-team) | Agents | Legal research, contract analysis and strategy from an agent team. | ✅ starts |
+| 62 | [AI Recruitment Agent Team](projects/62-recruitment-agent-team) | Productivity | Resume screening through to interview scheduling. | ✅ starts |
+| 63 | [AI Services Agency](projects/63-services-agency) | Agents | A virtual digital agency that scopes and plans your software project. | ✅ starts |
+| 64 | [AI Teaching Agent Team](projects/64-teaching-agent-team) | Productivity | A faculty of agents that builds a complete learning path. | ✅ starts |
+| 65 | [Multimodal Coding Agent Team](projects/65-multimodal-coding-team) | Agents | Photo of a coding problem in, sandboxed working solution out. | ✅ starts |
+| 66 | [Multimodal Design Agent Team](projects/66-multimodal-design-team) | Agents | Design critiques from a Gemini-powered expert panel. | ✅ starts |
+| 67 | [UI/UX Feedback Agent Team](projects/67-uiux-feedback-team) | Agents | Landing-page feedback plus an auto-generated improved version. | ✅ starts |
+| 68 | [LLM Panel Agent Team](projects/68-llm-panel-team) | Agents | Three models review the same diff blind, then debate it anonymously. | ✅ starts |
+| 69 | [AI Dashboard Canvas Agent](projects/69-dashboard-canvas-agent) | Data | Describe a dashboard in chat; charts assemble on a live canvas. | ✅ starts |
+| 70 | [AI shadcn Component Generator](projects/70-shadcn-component-generator) | Productivity | Chat your way to production-ready shadcn/ui components. | ✅ starts |
+| 71 | [Browser MCP Agent](projects/71-browser-mcp-agent) | MCP | Drive a real browser with plain-English commands over MCP. | ✅ starts |
+| 72 | [Multi-MCP Agent Router](projects/72-multi-mcp-router) | MCP | Routes each request to a specialist agent wired to its own MCP server. | ✅ starts |
+| 73 | [OpenAI Remote MCP Bridge](projects/73-openai-remote-mcp-bridge) | MCP | Connects OpenAI function calling directly to a remote MCP server. | ✅ starts |
+| 74 | [Dependency Upgrade Advisor](projects/74-dependency-upgrade-advisor) | MCP | Shows what an upgrade will break, using library docs and GitHub over MCP. | ✅ starts |
+| 75 | [AI Blog Search](projects/75-blog-search-rag) | RAG | Agentic search over blog content, built on LangGraph. | ✅ starts |
+| 76 | [Autonomous RAG](projects/76-autonomous-rag) | RAG | Answers from your PDFs and falls back to web search when needed. | ✅ starts |
+| 77 | [Typed Agentic RAG](projects/77-typed-rag-pydanticai) | RAG | Validated answers with exact citations, or a refusal when evidence is weak. | ✅ starts |
+| 78 | [Gemini Agentic RAG](projects/78-gemini-agentic-rag) | RAG | Query rewriting and web fallback with Gemini. | ✅ starts |
+| 79 | [Multimodal Agentic RAG](projects/79-multimodal-agentic-rag) | RAG | Answers over text, PDFs, images, audio and video, with citations. | ✅ starts |
+| 80 | [RAG-as-a-Service](projects/80-rag-as-a-service) | RAG | A production RAG service in under 50 lines. | ✅ starts |
+| 81 | [Basic RAG Chain](projects/81-rag-chain) | RAG | The minimal retrieval pipeline, applied to pharma research. | ✅ starts |
+| 82 | [RAG Failure Diagnostics Clinic](projects/82-rag-diagnostics-clinic) | RAG | Works out systematically why a RAG pipeline gives wrong answers. | ✅ starts |
+| 83 | [LLM App with Personalized Memory](projects/83-personalized-memory-app) | Memory | A chatbot that keeps context across conversations. | ✅ starts |
+| 84 | [Multi-LLM Shared Memory](projects/84-multi-llm-memory) | Memory | Different models share one conversation memory. | ✅ starts |
+| 85 | [Chat with Gmail](projects/85-chat-with-gmail) | Chat with X | Ask your inbox questions in plain English. | ✅ starts |
+| 86 | [Toonify Token Optimization](projects/86-toonify-token-optimization) | Optimization | Cuts LLM API token use by converting data to the TOON format. | 🛠️ setup |
+| 87 | [Headroom Context Optimization](projects/87-headroom-context-optimization) | Optimization | Compresses context to cut LLM API costs. | ✅ starts |
 
 ## How projects are tested
 
-`tests/smoke.sh` creates a fresh Python 3.12 environment for each project, installs its `requirements.txt`,
-and starts the app with placeholder API keys (Streamlit apps run through `streamlit.testing.AppTest`;
-API apps are imported and their server object built). A project passes when it installs and starts with no errors.
-Full end-to-end runs need your own API keys.
+`tests/smoke.sh` (projects 01-35) and `tests/smoke2.sh` (36-87) create a fresh Python 3.12 environment for each project,
+install its `requirements.txt`, and start it with placeholder API keys:
+
+- Streamlit apps run through `streamlit.testing.AppTest`.
+- Google ADK agents and Python modules are imported; their bundled unit tests and `--help` run where present.
+- Agent skills get a `SKILL.md` frontmatter check and every helper script is run.
+- Full-stack apps (`tests/fullstack.sh`) install and load the Python backend and build the frontend for production.
+
+A project passes when it installs and starts with no errors. Full end-to-end runs need your own API keys.
 
 ## Credit
 

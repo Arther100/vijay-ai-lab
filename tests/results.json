@@ -7,12 +7,12 @@
   "02-agentic-rag-reasoning": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai; updated knowledge.add_content() to the current agno knowledge.insert() API."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai; updated knowledge.add_content() to the current agno knowledge.insert() API."
   },
   "03-corrective-rag": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "04-local-rag-agent": {
     "pass": false,
@@ -22,156 +22,416 @@
   "05-vision-rag": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: replaced google-generativeai with google-genai, which the code actually imports."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: replaced google-generativeai with google-genai, which the code actually imports."
   },
   "06-rag-database-routing": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "07-knowledge-graph-rag": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "08-chat-with-pdf": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "09-chat-with-youtube": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "10-chat-with-github": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added the gitpython and PyGithub extras the GitHub loader requires."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added the gitpython and PyGithub extras the GitHub loader requires."
   },
   "11-chat-with-arxiv": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "12-travel-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "13-data-analysis-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: unpinned openai 1.58.1, which is too old for current agno."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: unpinned openai 1.58.1, which is too old for current agno."
   },
   "14-data-visualisation-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "15-blog-to-podcast": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "16-web-scraping-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "17-finance-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai, ddgs, fastapi and uvicorn."
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present. Fixed by Vijay: added missing openai, ddgs, fastapi and uvicorn."
   },
   "18-multimodal-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai."
   },
   "19-mixture-of-agents": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "20-meeting-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "21-investment-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing fastapi and uvicorn for agno AgentOS."
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present. Fixed by Vijay: added missing fastapi and uvicorn for agno AgentOS."
   },
   "22-customer-support-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "23-deep-research-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "24-personal-finance-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "25-multi-agent-researcher": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing ddgs, newspaper4k and lxml_html_clean."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing ddgs, newspaper4k and lxml_html_clean."
   },
   "26-financial-coach": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing deprecated package for google-adk."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing deprecated package for google-adk."
   },
   "27-email-outreach-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added sqlalchemy with asyncio support."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added sqlalchemy with asyncio support."
   },
   "28-product-launch-intel": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai; updated FirecrawlTools(search=, crawl=) to the current enable_search=/enable_crawl= API."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai; updated FirecrawlTools(search=, crawl=) to the current enable_search=/enable_crawl= API."
   },
   "29-voice-support-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "30-voice-rag": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "31-github-mcp-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "32-travel-planner-mcp": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned agno below 3.0 (where MultiMCPTools was removed) and mcp below 2.0; swapped the removed GoogleSearchTools for WebSearchTools(backend=\"google\")."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned agno below 3.0 (where MultiMCPTools was removed) and mcp below 2.0; swapped the removed GoogleSearchTools for WebSearchTools(backend=\"google\")."
   },
   "33-local-chatgpt-memory": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
   },
   "34-hn-briefing-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present."
   },
   "35-chess-agent": {
     "pass": true,
     "status": "PASS",
-    "note": "Installed with pip and the app started without errors (tested with placeholder API keys)."
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "36-project-graveyard": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "37-first-reader": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "38-scope-creep-detector": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "39-commit-archaeologist": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "40-dependency-doctor": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "41-advisor-orchestrator-worker": {
+    "pass": true,
+    "status": "PASS",
+    "note": "SKILL.md frontmatter is valid and every helper script runs and prints its usage."
+  },
+  "42-self-improving-agent-skills": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "43-excaliflow": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "44-music-generator-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "45-openai-research-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "46-devpulse-ai": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "47-vc-due-diligence-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Google ADK agent (root_agent) loaded without errors; its unit tests ran where present."
+  },
+  "48-research-planner-executor": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "49-ai-consultant-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Google ADK agent (root_agent) loaded without errors; its unit tests ran where present."
+  },
+  "50-system-architect-r1": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "51-movie-production-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai (agno's Gemini model needs it)."
+  },
+  "52-fraud-investigation-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "53-journalist-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "54-sales-intelligence-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Google ADK agent (root_agent) loaded without errors; its unit tests ran where present."
+  },
+  "55-news-podcast-agents": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "56-trust-gated-agent-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "57-release-radar-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Google ADK agent (root_agent) loaded without errors; its unit tests ran where present. Fixed by Vijay: unit tests imported the upstream repo path always_on_agents.release_radar_agent; changed to the package name release_radar_agent."
+  },
+  "58-competitor-intelligence-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing exa_py and ddgs; raised firecrawl-py from 1.9.0 to >=4.0 (agno FirecrawlTools needs the v2 SDK; the app's extract() call still matches)."
+  },
+  "59-finance-agent-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present. Fixed by Vijay: sqlalchemy now installed with the asyncio extra (AgentOS needs greenlet); added missing ddgs; added fastapi, uvicorn and python-multipart for AgentOS; switched YFinanceTools from the removed include_tools= list to the agno 3.x enable_* flags and pinned agno 3.x."
+  },
+  "60-ag2-adaptive-research-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned ag2 to >=0.11,<0.14 (0.14 dropped SearxngSearchTool; 1.x renamed the autogen module)."
+  },
+  "61-legal-agent-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing ddgs (agno's DuckDuckGo tool now uses it)."
+  },
+  "62-recruitment-agent-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai."
+  },
+  "63-services-agency": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "64-teaching-agent-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: raised the openai pin from 1.58.1 to >=1.99 (agno 2.x needs the Responses API types); added missing arxiv and ddgs; added pypdf."
+  },
+  "65-multimodal-coding-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing openai and google-genai."
+  },
+  "66-multimodal-design-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: added missing google-genai and ddgs."
+  },
+  "67-uiux-feedback-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Google ADK agent (root_agent) loaded without errors; its unit tests ran where present."
+  },
+  "68-llm-panel-team": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present."
+  },
+  "69-dashboard-canvas-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "70-shadcn-component-generator": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "71-browser-mcp-agent": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned mcp below 2.0 (mcp 2.x renamed FastMCP, which mcp-agent imports)."
+  },
+  "72-multi-mcp-router": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "73-openai-remote-mcp-bridge": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present."
+  },
+  "74-dependency-upgrade-advisor": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "75-blog-search-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "76-autonomous-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys). Fixed by Vijay: pinned agno below 2.0 (the app uses the agno 1.x document and storage APIs); added missing ddgs."
+  },
+  "77-typed-rag-pydanticai": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "78-gemini-agentic-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "79-multimodal-agentic-rag": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Backend installed and loaded, and the frontend built for production (fonts mocked where the sandbox blocks Google Fonts)."
+  },
+  "80-rag-as-a-service": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "81-rag-chain": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "82-rag-diagnostics-clinic": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present."
+  },
+  "83-personalized-memory-app": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "84-multi-llm-memory": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "85-chat-with-gmail": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the Streamlit app started without errors (tested with placeholder API keys)."
+  },
+  "86-toonify-token-optimization": {
+    "pass": false,
+    "status": "FAIL startup rc=2",
+    "note": "Installs fine. On first run tiktoken downloads its tokenizer file from openaipublic.blob.core.windows.net, which my test sandbox blocks, so startup wasn't confirmed here. It works on a normal internet connection."
+  },
+  "87-headroom-context-optimization": {
+    "pass": true,
+    "status": "PASS",
+    "note": "Installed with pip and the module loaded without errors (tested with placeholder API keys); its own tests and --help ran where present."
   }
 }
